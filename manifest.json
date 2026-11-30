@@ -1,15 +1,15 @@
 {
-    "versao":  "0.13.1",
-    "publicado_em":  "2026-11-26T16:38:12Z",
-    "notas":  "- Excluir parcela do contas a receber: em Financeiro \u003e Contas a receber, F8 Excluir parcela(s) (ou Del) tira parcelas lançadas por engano ou de teste. Dá para selecionar várias (Ctrl+clique ou Shift+clique). Pede confirmação e motivo. A parcela sai de \"Em aberto\", \"Vencidas\" e do saldo do cliente, e continua visível em \"Todas\" como cancelada. Parcela já paga ou com pagamento parcial precisa ter o recebimento estornado (F7) antes.",
+    "versao":  "0.13.2",
+    "publicado_em":  "2026-11-30T21:41:46Z",
+    "notas":  "- Reimprimir parcelas do crediário: em Financeiro \u003e Contas a receber, F4 2ª via da venda imprime de novo o comprovante da venda da parcela selecionada, com todas as parcelas, os vencimentos e a linha de assinatura do cliente. Serve para venda de qualquer dia (a 2ª via da tela de venda, F8, só mostra as vendas do caixa aberto).\n- Reimprimir recibo: no mesmo lugar, F3 Reimprimir recibo imprime de novo o recibo do último recebimento da parcela selecionada, marcado como 2ª via e com o nome de quem recebeu. Antes o recibo só saía na hora de receber.\n- As duas opções mostram o comprovante na tela antes de imprimir.",
     "pacote":  {
-                   "url":  "https://github.com/paulokadesh/loja-pdv-download/releases/download/v0.13.1/LojaPDV_atualizacao_0.13.1.zip",
-                   "sha256":  "aa4b4752bc6541f637e0eac534855313a701b2c27bedb2b0d8683e2d2d410f24",
-                   "tamanho":  3427199
+                   "url":  "https://github.com/paulokadesh/loja-pdv-download/releases/download/v0.13.2/LojaPDV_atualizacao_0.13.2.zip",
+                   "sha256":  "75d62ce8b20f4c15eced1a912487ab47a95d914bcbbd5a214166a5f30bfe45be",
+                   "tamanho":  3429611
                },
     "instalador":  {
-                       "url":  "https://github.com/paulokadesh/loja-pdv-download/releases/download/v0.13.1/LojaPDV_Setup_0.13.1.exe",
-                       "sha256":  "6a6ed8b4a88731db2ea261f651db18b8ddf8fe199c7d6c90d7760636c1646365",
-                       "tamanho":  14669285
+                       "url":  "https://github.com/paulokadesh/loja-pdv-download/releases/download/v0.13.2/LojaPDV_Setup_0.13.2.exe",
+                       "sha256":  "12d68488cb1728bb5bcd2bd2ab7c845a26b57c6d8d93ec28093f9a267fda1870",
+                       "tamanho":  14672186
                    }
 }
